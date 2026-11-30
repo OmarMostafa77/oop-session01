@@ -1,0 +1,14 @@
+C:\Users\PC\source\repos\SmartDeliverySystem\SmartDeliverySystem\bin\Debug\net10.0\SmartDeliverySystem.exe
+C:\Users\PC\source\repos\SmartDeliverySystem\SmartDeliverySystem\bin\Debug\net10.0\SmartDeliverySystem.deps.json
+C:\Users\PC\source\repos\SmartDeliverySystem\SmartDeliverySystem\bin\Debug\net10.0\SmartDeliverySystem.runtimeconfig.json
+C:\Users\PC\source\repos\SmartDeliverySystem\SmartDeliverySystem\bin\Debug\net10.0\SmartDeliverySystem.dll
+C:\Users\PC\source\repos\SmartDeliverySystem\SmartDeliverySystem\bin\Debug\net10.0\SmartDeliverySystem.pdb
+C:\Users\PC\source\repos\SmartDeliverySystem\SmartDeliverySystem\obj\Debug\net10.0\SmartDeliverySystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\source\repos\SmartDeliverySystem\SmartDeliverySystem\obj\Debug\net10.0\SmartDeliverySystem.AssemblyInfoInputs.cache
+C:\Users\PC\source\repos\SmartDeliverySystem\SmartDeliverySystem\obj\Debug\net10.0\SmartDeliverySystem.AssemblyInfo.cs
+C:\Users\PC\source\repos\SmartDeliverySystem\SmartDeliverySystem\obj\Debug\net10.0\SmartDeliverySystem.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\SmartDeliverySystem\SmartDeliverySystem\obj\Debug\net10.0\SmartDeliverySystem.dll
+C:\Users\PC\source\repos\SmartDeliverySystem\SmartDeliverySystem\obj\Debug\net10.0\refint\SmartDeliverySystem.dll
+C:\Users\PC\source\repos\SmartDeliverySystem\SmartDeliverySystem\obj\Debug\net10.0\SmartDeliverySystem.pdb
+C:\Users\PC\source\repos\SmartDeliverySystem\SmartDeliverySystem\obj\Debug\net10.0\SmartDeliverySystem.genruntimeconfig.cache
+C:\Users\PC\source\repos\SmartDeliverySystem\SmartDeliverySystem\obj\Debug\net10.0\ref\SmartDeliverySystem.dll
